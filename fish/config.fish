@@ -40,6 +40,8 @@ alias ls "eza --icons"
 alias ll "eza -al --icons"
 alias l "eza -a --icons"
 alias snvim "sudo -E nvim"
+alias yayc "yay -Sca"
+alias aria2c "aria2c -c -x 10"
 #alias cat bat
 alias rmr "rm -rf"
 alias cls clear

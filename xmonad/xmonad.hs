@@ -475,6 +475,7 @@ myStartupHook = do
    spawnOnce "pasystray -g"
    spawnOnce "qbittorrent"
    spawnOnce "idlehook"
+   spawnOnce "blueman-applet"
 
    --spawnOnce "mate-power-manager"
    --spawnOnce "xautolock -time 30 -locker 'i3lock --radius 100 -eki ~/Saver/shaded_landscape.png -F --ring-width 3  --time-str='%H:%M' && echo mem > /sys/power/state' -detectsleep -killtime 60 -killer 'mate-session-save --logout'"
@@ -572,6 +573,7 @@ myManageHook = composeAll
    , appName   =? "Calendar"                    --> doCenterFloat
    , appName   =? "Dark Reader developer tools" --> doCenterFloat
    , className   =? "DesktopEditors"              --> doCenterFloat
+   , className   =? "Navigator"              --> doCenterFloat
    , className =? "conky"                       --> doIgnore
    -- TODO:Add MavisBeacon to doCenterFloat
    --, title     =? "MavisBeacon.exe - Wine desktop"  --> doCenterFloat
