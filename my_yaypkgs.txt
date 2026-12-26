@@ -7,13 +7,15 @@ catppuccin-cursors-macchiato
 catppuccin-cursors-mocha
 catppuccin-gtk-theme-macchiato
 catppuccin-gtk-theme-mocha
-electron37
 epson-inkjet-printer-escpr
 ferdium-bin
+gnu-netcat
 google-earth-pro
 gtkmm
 i3lock-color
+idevicerestore-git
 jamesdsp-pipewire-bin
+lib32-systemd
 libideviceactivation-git
 libimobiledevice-git
 libimobiledevice-glue-git
@@ -25,8 +27,8 @@ masterpdfeditor
 nitrogen
 onlyoffice-bin
 open-tv-bin
+plib
 times-newer-roman
-transmission3-cli
 trayer
 ventoy-bin
 xdman-beta-bin
